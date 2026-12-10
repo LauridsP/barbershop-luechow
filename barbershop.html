@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gentlemen’s Barber Shop Lüchow</title>
+<meta name="claude:search" content="Website des Gentlemen’s Barber Shop in Lüchow (Wendland). Zeigt Leistungen (Haarschnitt, Fades, Bartstyling), Atmosphäre, Öffnungszeiten mit Live-Anzeige, Adresse, Telefon und Route. Helles und dunkles Design mit einem Barber-Pole-Streifen am Rand. Auch: Friseur, Herrenfriseur, Barbier.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F6F6F3; --ink:#16233B; --muted:#5A6577; --line:#D9DCE2; --card:#FFFFFF;
+  --red:#C8242B; --blue:#2457A6; --btn:#16233B; --btnink:#FFFFFF;
+  --head:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+  --body:"Barlow",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0F1726; --ink:#EEF0F4; --muted:#9AA5B8; --line:#26334D; --card:#16213A;
+    --red:#E04A50; --blue:#6B9BE0; --btn:#EEF0F4; --btnink:#0F1726; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0F1726; --ink:#EEF0F4; --muted:#9AA5B8; --line:#26334D; --card:#16213A;
+  --red:#E04A50; --blue:#6B9BE0; --btn:#EEF0F4; --btnink:#0F1726; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.55 var(--body);
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.pole{position:fixed;left:0;top:0;bottom:0;width:14px;
+  background:repeating-linear-gradient(135deg,var(--red) 0 14px,#fff 14px 28px,var(--blue) 28px 42px,#fff 42px 56px);
+  background-size:80px 80px;animation:roll 6s linear infinite}
+@keyframes roll{to{background-position:0 80px}}
+@media (prefers-reduced-motion:reduce){.pole{animation:none}}
+main{max-width:720px;margin:0 auto;padding:56px 24px 40px 44px}
+h1{font:800 clamp(46px,12vw,88px)/.92 var(--head);margin:0 0 18px;letter-spacing:.005em}
+h2{font:700 30px/1.1 var(--head);margin:0 0 14px}
+.lead{font-size:21px;color:var(--muted);margin:0 0 26px;max-width:30em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px}
+a.btn{display:inline-block;padding:14px 22px;border-radius:4px;font-weight:600;text-decoration:none;
+  background:var(--btn);color:var(--btnink);border:2px solid var(--btn)}
+a.btn.alt{background:transparent;color:var(--ink);border-color:var(--ink)}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.rating{margin:0;color:var(--muted);font-size:17px}
+.rating strong{color:var(--ink)}
+section{margin-top:56px;padding-top:28px;border-top:2px solid var(--line)}
+.status{display:inline-block;margin:0 0 14px;font-weight:600}
+.status.open{color:var(--blue)} .status.closed{color:var(--red)}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line)}
+th,td{text-align:left;padding:11px 16px;border-bottom:1px solid var(--line);font-weight:500}
+tr:last-child th,tr:last-child td{border-bottom:0}
+td{text-align:right;font-variant-numeric:tabular-nums}
+tr.today{background:var(--bg);box-shadow:inset 4px 0 0 var(--red)}
+tr.today th,tr.today td{font-weight:700}
+address{font-style:normal;margin-bottom:14px}
+.svc{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.svc li{padding-left:16px;border-left:4px solid var(--red)}
+.svc li:nth-child(2){border-color:var(--blue)}
+.svc strong{display:block;font:700 24px/1.2 var(--head)}
+.svc span{color:var(--muted)}
+p.note{max-width:34em;margin:0 0 12px}
+footer{margin-top:56px;color:var(--muted);font-size:15px}
+</style>
+</head>
+<body>
+<div class="pole" aria-hidden="true"></div>
+<main>
+  <h1>Gentlemen’s Barber Shop</h1>
+  <p class="lead">Präzise Haarschnitte, saubere Fades und Bartstyling in entspannter Atmosphäre. Mitten in Lüchow.</p>
+  <div class="cta">
+    <a class="btn" href="tel:+4958419764321">Jetzt anrufen</a>
+    <a class="btn alt" href="https://maps.google.com/?cid=3048272823525464035" target="_blank" rel="noopener">Route öffnen</a>
+  </div>
+  <p class="rating"><strong>4,8 von 5 Sternen</strong> bei 378 Google-Bewertungen</p>
+
+  <section aria-labelledby="leistungen">
+    <h2 id="leistungen">Leistungen</h2>
+    <ul class="svc">
+      <li><strong>Haarschnitte</strong><span>Präzise geschnitten, so wie du es dir wünschst.</span></li>
+      <li><strong>Fades</strong><span>Saubere Übergänge.</span></li>
+      <li><strong>Bartstyling</strong><span>Professionell in Form gebracht.</span></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="laden">
+    <h2 id="laden">Der Laden</h2>
+    <p class="note">Eine Auszeit mit klassischem Barbershop-Flair. Viele Gäste erleben den Laden als freundlich, entspannt und gut organisiert, auch bei spontanen Besuchen.</p>
+    <p class="note">Gelobt werden saubere, wunschgemäße Schnitte, ein routiniertes Team und ein zuvorkommender Umgang.</p>
+    <p class="note">Auch Kinder sind willkommen. Ein WC ist vorhanden.</p>
+  </section>
+
+  <section aria-labelledby="zeiten">
+    <h2 id="zeiten">Öffnungszeiten</h2>
+    <p class="status" id="status"></p>
+    <table>
+      <tr data-d="1"><th>Montag</th><td>9:00–19:00</td></tr>
+      <tr data-d="2"><th>Dienstag</th><td>9:00–19:00</td></tr>
+      <tr data-d="3"><th>Mittwoch</th><td>9:00–19:00</td></tr>
+      <tr data-d="4"><th>Donnerstag</th><td>9:00–19:00</td></tr>
+      <tr data-d="5"><th>Freitag</th><td>9:00–19:00</td></tr>
+      <tr data-d="6"><th>Samstag</th><td>9:00–15:00</td></tr>
+      <tr data-d="0"><th>Sonntag</th><td>geschlossen</td></tr>
+    </table>
+  </section>
+
+  <section aria-labelledby="ort">
+    <h2 id="ort">So erreichst du uns</h2>
+    <address>Schmiedestraße 1B<br>29439 Lüchow (Wendland)</address>
+    <p><a href="tel:+4958419764321">05841 9764321</a></p>
+  </section>
+
+  <footer>© Gentlemen’s Barber Shop, Lüchow (Wendland)</footer>
+</main>
+<script>
+(function(){
+  var H={0:null,1:[9,19],2:[9,19],3:[9,19],4:[9,19],5:[9,19],6:[9,15]};
+  var now=new Date(),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+  var row=document.querySelector('tr[data-d="'+d+'"]');
+  if(row)row.className="today";
+  var s=document.getElementById("status"),t=H[d];
+  if(t&&h>=t[0]&&h<t[1]){s.textContent="Jetzt geöffnet, bis "+t[1]+":00 Uhr";s.className="status open";}
+  else{s.textContent="Gerade geschlossen";s.className="status closed";}
+})();
+</script>
+</body>
+</html>
